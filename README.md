@@ -1,109 +1,36 @@
-# Medimap
-💊 Pharmacy Desert Navigator
-A localized Progressive Web App (PWA) designed to bridge the gap in prescription affordability. The platform empowers elderly and uninsured individuals to find the lowest medication prices, compare pharmacy wait times, and access discount coupons through real-time crowdsourced data.
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-🌟 Features
-For Patients & Caregivers
-Smart Barcode Scanner: Scan prescription bottles to instantly identify medications.
+## Getting Started
 
-Price Comparison Map: Geo-located view of nearby pharmacies with real-time price points.
+First, run the development server:
 
-Wait-Time Indicator: User-reported pharmacy busy-ness levels to save time for elderly patients.
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-Coupon Wallet: Integration of digital discount codes and manufacturer assistance programs.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-Offline Mode: Access saved pharmacy locations and price history without an active internet connection.
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-For "Price Scouts" (Gamification)
-Data Crowdsourcing: Users earn "Health Points" for verifying or updating prices at local pharmacies.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-Leaderboard: Community recognition for the most active contributors.
+## Learn More
 
-Verification System: Multi-user verification to ensure data accuracy.
+To learn more about Next.js, take a look at the following resources:
 
-💻 Tech Stack
-Frontend: React + TypeScript + Tailwind CSS
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-PWA Features: Vite PWA Plugin (Service Workers, Manifest)
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-Backend: Supabase (PostgreSQL + Real-time subscriptions for price updates)
+## Deploy on Vercel
 
-Scanner: html5-qrcode or Zxing for browser-based barcode scanning
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Maps: Google Maps API or Leaflet (OpenStreetMap)
-
-Icons: Lucide React
-
-🛠️ Getting Started
-1. Prerequisites
-Node.js 18+
-
-Supabase Account
-
-Google Maps API Key (Optional for Map view)
-
-2. Environment Setup
-Create a .env file in the project root:
-
-Code snippet
-VITE_SUPABASE_URL=your_supabase_url
-VITE_SUPABASE_ANON_KEY=your_supabase_key
-VITE_GOOGLE_MAPS_API_KEY=your_api_key
-3. Database Schema
-The database is structured to handle high-frequency community updates:
-
-pharmacies - Name, location, and contact info.
-
-medications - Global database of drug names and dosages.
-
-price_logs - Crowdsourced price entries with timestamps.
-
-users - Profiles with "Scout" points and reward history.
-
-coupons - Available discounts linked to specific pharmacies.
-
-🚶 Key Workflows
-The Comparison Workflow
-Search: User scans a barcode or types a medication name.
-
-Filter: Sort by "Lowest Price," "Shortest Wait," or "Closest Distance."
-
-Navigate: Select a pharmacy and get directions via the integrated map.
-
-Save: Apply a digital coupon at the checkout counter.
-
-The "Scout" Workflow
-Check-In: User arrives at a pharmacy.
-
-Update: Input the current price for a common medication.
-
-Validate: Confirm if the current "Wait Time" displayed is accurate.
-
-Reward: Earn points toward the monthly "Community Health Champion" badge.
-
-🎨 Design System
-Colors
-Primary: Indigo (#4F46E5) - Professional & Medical
-
-Secondary: Teal (#14B8A6) - Health & Wellness
-
-Accent: Rose (#F43F5E) - Savings & Urgent Alerts
-
-Background: Soft Gray (#F9FAFB) - Low eye strain for elderly users
-
-Typography
-Font: Inter or System UI (Sans-Serif)
-
-Accessibility: High contrast ratios and large touch targets (minimum 44x44px) for elderly dexterity.
-
-🚀 Future Enhancements
-AI Price Prediction: Predict price fluctuations based on historical trends.
-
-Direct-to-Home Delivery: Integration with local delivery startups.
-
-Multilingual Support: Hindi and regional language support for rural accessibility.
-
-Reminder System: Automatic notifications when it's time to refill a prescription.
-
-📄 License
-MIT License
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
